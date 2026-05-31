@@ -1,0 +1,310 @@
+{
+  "1510294583848997045": {
+    "guildId": "1510294583848997045",
+    "modules": {
+      "leveling": true,
+      "automod": true,
+      "welcome": true,
+      "tickets": true,
+      "giveaway": true,
+      "polls": true
+    },
+    "leveling": {
+      "xpPerMessage": 15,
+      "cooldown": 60,
+      "levelUpChannel": null,
+      "levelUpMessage": "🎉 {user} passe au niveau **{level}** !",
+      "roleRewards": []
+    },
+    "welcome": {
+      "channel": "1510294995385712730",
+      "message": "Bienvenue {user} sur **{server}** ! 🎉",
+      "leaveChannel": null,
+      "leaveMessage": "**{user}** a quitté le serveur.",
+      "autorole": null,
+      "dmMessage": ""
+    },
+    "automod": {
+      "antiSpam": true,
+      "antiLinks": true,
+      "antiCaps": true,
+      "bannedWords": [],
+      "whitelistedDomains": [
+        "discord.gg",
+        "youtube.com",
+        "youtu.be"
+      ],
+      "spamThreshold": 5,
+      "action": "warn",
+      "muteDuration": 10
+    },
+    "tickets": {
+      "logChannel": "1510295032161112074",
+      "supportRole": "1510294975840260186",
+      "maxPerUser": 1,
+      "categories": [
+        {
+          "emoji": "❓",
+          "label": "Support",
+          "description": "Aide générale"
+        },
+        {
+          "emoji": "🚨",
+          "label": "Report",
+          "description": "Signaler un membre"
+        },
+        {
+          "emoji": "🤝",
+          "label": "Partenariat",
+          "description": "Proposer un partenariat"
+        }
+      ]
+    },
+    "logs": {
+      "channel": "1510295042839810169",
+      "events": [
+        "messageDelete",
+        "memberJoin",
+        "memberLeave",
+        "ban",
+        "kick",
+        "warn"
+      ]
+    },
+    "moderation": {
+      "muteRole": null,
+      "modLogChannel": null
+    }
+  },
+  "1510320309717176552": {
+    "guildId": "1510320309717176552",
+    "modules": {
+      "leveling": true,
+      "automod": true,
+      "welcome": true,
+      "tickets": true,
+      "giveaway": true,
+      "polls": true
+    },
+    "leveling": {
+      "xpPerMessage": 15,
+      "cooldown": 60,
+      "levelUpChannel": null,
+      "levelUpMessage": "🎉 {user} passe au niveau **{level}** !",
+      "roleRewards": []
+    },
+    "welcome": {
+      "channel": "1510321016893866004",
+      "message": "Bienvenue {user} sur **{server}** ! 🎉",
+      "leaveChannel": null,
+      "leaveMessage": "**{user}** a quitté le serveur.",
+      "autorole": null,
+      "dmMessage": ""
+    },
+    "automod": {
+      "antiSpam": true,
+      "antiLinks": true,
+      "antiCaps": true,
+      "bannedWords": [],
+      "whitelistedDomains": [
+        "discord.gg",
+        "youtube.com",
+        "youtu.be"
+      ],
+      "spamThreshold": 5,
+      "action": "warn",
+      "muteDuration": 10
+    },
+    "tickets": {
+      "logChannel": "1510321040943878314",
+      "supportRole": "1510320992172380240",
+      "maxPerUser": 1,
+      "categories": [
+        {
+          "emoji": "❓",
+          "label": "Support",
+          "description": "Aide générale"
+        },
+        {
+          "emoji": "🚨",
+          "label": "Report",
+          "description": "Signaler un membre"
+        },
+        {
+          "emoji": "🤝",
+          "label": "Partenariat",
+          "description": "Proposer un partenariat"
+        }
+      ]
+    },
+    "logs": {
+      "channel": "1510321052868280431",
+      "events": [
+        "messageDelete",
+        "memberJoin",
+        "memberLeave",
+        "ban",
+        "kick",
+        "warn"
+      ]
+    },
+    "moderation": {
+      "muteRole": null,
+      "modLogChannel": null
+    }
+  },
+  "1510323234476916958": {
+    "guildId": "1510323234476916958",
+    "modules": {
+      "leveling": true,
+      "automod": true,
+      "welcome": true,
+      "tickets": true,
+      "giveaway": true,
+      "polls": true
+    },
+    "leveling": {
+      "xpPerMessage": 15,
+      "cooldown": 60,
+      "levelUpChannel": null,
+      "levelUpMessage": "🎉 {user} passe au niveau **{level}** !",
+      "roleRewards": []
+    },
+    "welcome": {
+      "channel": "1510323392648314891",
+      "message": "Bienvenue {user} sur **{server}** ! 🎉",
+      "leaveChannel": null,
+      "leaveMessage": "**{user}** a quitté le serveur.",
+      "autorole": null,
+      "dmMessage": ""
+    },
+    "automod": {
+      "antiSpam": true,
+      "antiLinks": true,
+      "antiCaps": true,
+      "bannedWords": [],
+      "whitelistedDomains": [
+        "discord.gg",
+        "youtube.com",
+        "youtu.be"
+      ],
+      "spamThreshold": 5,
+      "action": "warn",
+      "muteDuration": 10
+    },
+    "tickets": {
+      "logChannel": "1510323418019659827",
+      "supportRole": "1510323367243415774",
+      "maxPerUser": 1,
+      "categories": [
+        {
+          "emoji": "❓",
+          "label": "Support",
+          "description": "Aide générale"
+        },
+        {
+          "emoji": "🚨",
+          "label": "Report",
+          "description": "Signaler un membre"
+        },
+        {
+          "emoji": "🤝",
+          "label": "Partenariat",
+          "description": "Proposer un partenariat"
+        }
+      ]
+    },
+    "logs": {
+      "channel": "1510323430367428778",
+      "events": [
+        "messageDelete",
+        "memberJoin",
+        "memberLeave",
+        "ban",
+        "kick",
+        "warn"
+      ]
+    },
+    "moderation": {
+      "muteRole": null,
+      "modLogChannel": null
+    }
+  },
+  "1510556802050429088": {
+    "guildId": "1510556802050429088",
+    "modules": {
+      "leveling": true,
+      "automod": true,
+      "welcome": true,
+      "tickets": true,
+      "giveaway": true,
+      "polls": true
+    },
+    "leveling": {
+      "xpPerMessage": 15,
+      "cooldown": 60,
+      "levelUpChannel": null,
+      "levelUpMessage": "🎉 {user} passe au niveau **{level}** !",
+      "roleRewards": []
+    },
+    "welcome": {
+      "channel": "1510557123300425829",
+      "message": "Bienvenue {user} sur **{server}** ! 🎉",
+      "leaveChannel": null,
+      "leaveMessage": "**{user}** a quitté le serveur.",
+      "autorole": null,
+      "dmMessage": ""
+    },
+    "automod": {
+      "antiSpam": true,
+      "antiLinks": true,
+      "antiCaps": true,
+      "bannedWords": [],
+      "whitelistedDomains": [
+        "discord.gg",
+        "youtube.com",
+        "youtu.be"
+      ],
+      "spamThreshold": 5,
+      "action": "warn",
+      "muteDuration": 10
+    },
+    "tickets": {
+      "logChannel": "1510557159295815720",
+      "supportRole": "1510557100151930932",
+      "maxPerUser": 1,
+      "categories": [
+        {
+          "emoji": "❓",
+          "label": "Support",
+          "description": "Aide générale"
+        },
+        {
+          "emoji": "🚨",
+          "label": "Report",
+          "description": "Signaler un membre"
+        },
+        {
+          "emoji": "🤝",
+          "label": "Partenariat",
+          "description": "Proposer un partenariat"
+        }
+      ]
+    },
+    "logs": {
+      "channel": "1510557172122255432",
+      "events": [
+        "messageDelete",
+        "memberJoin",
+        "memberLeave",
+        "ban",
+        "kick",
+        "warn"
+      ]
+    },
+    "moderation": {
+      "muteRole": null,
+      "modLogChannel": null
+    }
+  }
+}
